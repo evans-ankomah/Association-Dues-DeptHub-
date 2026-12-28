@@ -1,7 +1,7 @@
 {
   "name": "depthub-frontend",
   "private": true,
-  "license": "AGPL-3.0-or-later",
+  "license": "MIT",
   "scripts": {
     "vendor": "node scripts/vendor.mjs",
     "build": "npm run vendor && tailwindcss -i assets/src/app.css -o static/css/app.css --minify",

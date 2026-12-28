@@ -96,12 +96,6 @@ seed/         anonymised UMaT sample-data generator (see seed/README.md)
 
 ## License
 
-Copyright (C) 2026 Evans Ankomah.
+Copyright (c) 2026 Evans Ankomah.
 
-DeptHub is free software: you can redistribute it and/or modify it under the terms of the
-[GNU Affero General Public License](LICENSE) as published by the Free Software Foundation,
-either version 3 of the License, or (at your option) any later version (`AGPL-3.0-or-later`).
-
-If you run a modified version of DeptHub as a network service, the AGPL requires you to offer
-your users the corresponding source code. For a commercial licence without these terms,
-contact the copyright holder through GitHub.
+DeptHub is released under the [MIT License](LICENSE).
